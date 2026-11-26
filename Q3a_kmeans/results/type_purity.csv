@@ -1,0 +1,28 @@
+weapon_type,weapons,main_cluster,pct_in_main_cluster
+Torches,6,Medium weapons,100.0
+Whips,6,Medium weapons,100.0
+LightBows,5,Ranged (bows),100.0
+Bows,7,Ranged (bows),100.0
+CurvedSwords,14,Medium weapons,100.0
+ColossalWeapons,15,Colossal weapons,100.0
+Greatbows,4,Ranged (bows),100.0
+GreatSpears,6,Large weapons,100.0
+Twinblades,6,Medium weapons,100.0
+Katanas,8,Medium weapons,100.0
+Flails,5,Medium weapons,100.0
+Spears,16,Medium weapons,94.0
+Hammers,15,Medium weapons,93.0
+GreatHammers,14,Large weapons,93.0
+ColossalSwords,11,Colossal weapons,91.0
+Greataxes,11,Large weapons,91.0
+Fists,9,Medium weapons,89.0
+Greatswords,19,Large weapons,89.0
+Axes,13,Medium weapons,85.0
+StraightSwords,19,Medium weapons,84.0
+Halberds,16,Large weapons,75.0
+Claws,4,High-crit (mostly daggers),75.0
+Reapers,4,Medium weapons,75.0
+HeavyThrustingSwords,4,Medium weapons,75.0
+ThrustingSwords,7,Medium weapons,71.0
+Daggers,16,High-crit (mostly daggers),69.0
+CurvedGreatswords,9,Large weapons,67.0

@@ -1,0 +1,5 @@
+Model,MSE,RMSE,R2
+Linear regression (GD),21.2196,4.6065,0.9274
+Polynomial (degree 6),18.3162,4.2797,0.9374
+"Ridge (degree 6, α = 0.298)",17.4768,4.1805,0.9402
+"Lasso (degree 6, α = 0.00012)",17.4124,4.1728,0.9404

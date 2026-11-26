@@ -1,0 +1,4 @@
+,Test MSE (median),Test RMSE (median),Test R2 (median),CV alpha (median),Zeroed weights (mean)
+OLS (no penalty),8379.9572,91.5421,-27.6596,,0.0
+Ridge,23.4327,4.8407,0.9199,18.8739,0.0
+Lasso,19.0841,4.3685,0.9347,0.161,188.9

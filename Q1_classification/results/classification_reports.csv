@@ -1,0 +1,25 @@
+,precision,recall,f1-score,support,Model
+Smooth,0.7818,0.8183,0.7997,600.0,KNN
+Disk Edge-on,0.9057,0.88,0.8926,600.0,KNN
+Spiral,0.8319,0.8167,0.8242,600.0,KNN
+accuracy,0.8383,0.8383,0.8383,0.8383,KNN
+macro avg,0.8398,0.8383,0.8388,1800.0,KNN
+weighted avg,0.8398,0.8383,0.8388,1800.0,KNN
+Smooth,0.7624,0.7967,0.7791,600.0,Decision Tree
+Disk Edge-on,0.8866,0.8733,0.8799,600.0,Decision Tree
+Spiral,0.7818,0.7583,0.7699,600.0,Decision Tree
+accuracy,0.8094,0.8094,0.8094,0.8094,Decision Tree
+macro avg,0.8103,0.8094,0.8097,1800.0,Decision Tree
+weighted avg,0.8103,0.8094,0.8097,1800.0,Decision Tree
+Smooth,0.8672,0.86,0.8636,600.0,SVM (RBF)
+Disk Edge-on,0.9326,0.945,0.9387,600.0,SVM (RBF)
+Spiral,0.871,0.8667,0.8688,600.0,SVM (RBF)
+accuracy,0.8906,0.8906,0.8906,0.8906,SVM (RBF)
+macro avg,0.8903,0.8906,0.8904,1800.0,SVM (RBF)
+weighted avg,0.8903,0.8906,0.8904,1800.0,SVM (RBF)
+Smooth,0.9729,0.9567,0.9647,600.0,CNN (ResNet)
+Disk Edge-on,0.9736,0.9817,0.9776,600.0,CNN (ResNet)
+Spiral,0.9537,0.9617,0.9577,600.0,CNN (ResNet)
+accuracy,0.9667,0.9667,0.9667,0.9667,CNN (ResNet)
+macro avg,0.9667,0.9667,0.9667,1800.0,CNN (ResNet)
+weighted avg,0.9667,0.9667,0.9667,1800.0,CNN (ResNet)

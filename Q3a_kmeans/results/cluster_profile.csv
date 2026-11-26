@@ -1,0 +1,6 @@
+cluster,cluster_name,size,weight,poise_dmg,crit_multiplier,total_dmg,physical_def,elem_guard,guard_boost,status_resistance,top_weapon_types,examples
+1,Ranged (bows),16,5.5,76.2,100.0,213.0,0.0,0.0,0.0,0.0,"Bows 7, LightBows 5, Greatbows 4",
+0,High-crit (mostly daggers),23,2.8,71.5,113.7,238.5,38.7,24.3,24.2,11.4,"Daggers 11, StraightSwords 3, Claws 3, ThrustingSwords 2","Lordsworn's Straight Sword, Noble's Slender Sword, Katar, Great epee, Bloodstained Dagger"
+2,Medium weapons,128,4.6,94.2,100.1,310.3,40.4,28.7,31.9,13.8,"StraightSwords 16, Spears 15, Hammers 14, CurvedSwords 14","Celebrant's Rib-Rake, Clayman's Harpoon, Cross-Naginata, Iron Spear, Partisan"
+3,Large weapons,69,10.1,141.2,100.3,357.8,62.4,36.3,50.1,19.6,"Greatswords 17, GreatHammers 13, Halberds 12, Greataxes 10","Lordsworn's Greatsword, Knight's Greatsword, Iron Greatsword, Gargoyle's Greatsword, Forked Greatsword"
+4,Colossal weapons,33,18.5,166.9,100.5,448.2,72.7,44.7,57.8,24.7,"ColossalWeapons 15, ColossalSwords 10, Greatswords 2, CurvedGreatswords 2","Executioner's Greataxe, Duelist Greataxe, Giant-Crusher, Golem's Halberd, Prelate's Inferno Crozier"

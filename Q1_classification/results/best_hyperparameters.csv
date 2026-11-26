@@ -1,0 +1,5 @@
+Model,Best hyper-parameters,CV / validation accuracy
+KNN,"{""n_neighbors"": 35, ""weights"": ""distance""}",0.8267
+Decision Tree,"{""max_depth"": 8, ""min_samples_leaf"": 10}",0.8097
+SVM (RBF),"{""C"": 100, ""gamma"": 0.01}",0.8797
+CNN (ResNet),"{""epochs_run"": 50, ""best_epoch"": 41}",0.9611

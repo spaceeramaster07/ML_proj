@@ -1,0 +1,270 @@
+cluster,cluster_name,weapon_name,weapon_type,weapon_class,unique,weight,poise_dmg,crit_multiplier,total_dmg,physical_def,elem_guard,guard_boost,status_resistance
+1,Ranged (bows),Albinauric Bow,Bows,ranged,True,4.5,60.0,100,200,0.0,0.0,0.0,0.0
+1,Ranged (bows),Black Bow,Bows,ranged,True,4.0,60.0,100,171,0.0,0.0,0.0,0.0
+1,Ranged (bows),Erdtree Bow,Bows,ranged,True,4.0,60.0,100,220,0.0,0.0,0.0,0.0
+1,Ranged (bows),Horn Bow,Bows,ranged,True,4.5,60.0,100,232,0.0,0.0,0.0,0.0
+1,Ranged (bows),Longbow,Bows,ranged,True,4.0,60.0,100,196,0.0,0.0,0.0,0.0
+1,Ranged (bows),Pulley Bow,Bows,ranged,True,5.0,60.0,100,188,0.0,0.0,0.0,0.0
+1,Ranged (bows),Serpent Bow,Bows,ranged,True,3.5,60.0,100,183,0.0,0.0,0.0,0.0
+1,Ranged (bows),Erdtree Greatbow,Greatbows,ranged,True,11.0,150.0,100,306,0.0,0.0,0.0,0.0
+1,Ranged (bows),Golem Greatbow,Greatbows,ranged,True,14.5,150.0,100,318,0.0,0.0,0.0,0.0
+1,Ranged (bows),Greatbow,Greatbows,ranged,True,10.0,150.0,100,306,0.0,0.0,0.0,0.0
+1,Ranged (bows),Lion Greatbow,Greatbows,ranged,True,9.5,150.0,100,294,0.0,0.0,0.0,0.0
+1,Ranged (bows),Composite Bow,LightBows,ranged,True,3.0,40.0,100,159,0.0,0.0,0.0,0.0
+1,Ranged (bows),Harp Bow,LightBows,ranged,True,2.0,40.0,100,151,0.0,0.0,0.0,0.0
+1,Ranged (bows),Misbegotten Shortbow,LightBows,ranged,True,3.0,40.0,100,166,0.0,0.0,0.0,0.0
+1,Ranged (bows),Red Branch Shortbow,LightBows,ranged,True,2.5,40.0,100,159,0.0,0.0,0.0,0.0
+1,Ranged (bows),Shortbow,LightBows,ranged,True,2.5,40.0,100,159,0.0,0.0,0.0,0.0
+0,High-crit (mostly daggers),Highland Axe,Axes,light,False,4.5,112.0,110,313,47.0,31.0,37.2,15.0
+0,High-crit (mostly daggers),Bloodhound Claws,Claws,light,False,3.0,78.0,110,242,38.0,22.0,26.4,11.0
+0,High-crit (mostly daggers),Hookclaws,Claws,light,False,2.0,72.0,110,227,35.0,20.0,24.0,10.0
+0,High-crit (mostly daggers),Raptor Talons,Claws,light,False,1.5,68.0,110,210,33.0,19.0,22.8,9.0
+0,High-crit (mostly daggers),Morgott's Cursed Sword,CurvedGreatswords,large,True,7.5,96.0,110,294,55.0,29.0,38.5,17.0
+0,High-crit (mostly daggers),Black Knife,Daggers,light,True,2.0,56.0,110,320,26.0,21.75,16.5,10.0
+0,High-crit (mostly daggers),Blade of Calling,Daggers,light,True,1.5,56.0,110,278,31.0,21.0,16.5,10.0
+0,High-crit (mostly daggers),Bloodstained Dagger,Daggers,light,False,2.0,60.0,110,198,36.0,21.0,18.0,10.0
+0,High-crit (mostly daggers),Dagger,Daggers,light,False,1.5,60.0,130,181,35.0,20.0,18.0,10.0
+0,High-crit (mostly daggers),Erdsteel Dagger,Daggers,light,False,2.0,60.0,110,164,36.0,21.0,18.0,10.0
+0,High-crit (mostly daggers),Glintstone Kris,Daggers,light,True,1.5,56.0,110,305,23.0,21.75,16.5,10.0
+0,High-crit (mostly daggers),Great Knife,Daggers,light,False,1.5,60.0,110,183,35.0,20.0,18.0,10.0
+0,High-crit (mostly daggers),Misericorde,Daggers,light,False,2.0,56.0,140,225,36.0,21.0,18.0,10.0
+0,High-crit (mostly daggers),Parrying Dagger,Daggers,light,False,1.5,60.0,110,183,35.0,20.0,18.0,10.0
+0,High-crit (mostly daggers),Reduvia,Daggers,light,True,2.5,62.0,110,193,38.0,22.0,17.6,11.0
+0,High-crit (mostly daggers),Scorpion's Stinger,Daggers,light,True,2.5,62.0,110,193,38.0,22.0,17.6,11.0
+0,High-crit (mostly daggers),Katar,Fists,light,False,2.5,100.0,110,237,36.0,21.0,25.2,10.0
+0,High-crit (mostly daggers),Great epee,HeavyThrustingSwords,large,False,6.5,94.0,124,303,52.0,36.0,37.2,15.0
+0,High-crit (mostly daggers),Lordsworn's Straight Sword,StraightSwords,light,False,3.5,90.0,110,281,45.0,30.0,36.0,15.0
+0,High-crit (mostly daggers),Noble's Slender Sword,StraightSwords,light,False,3.5,80.0,110,247,43.0,29.0,36.0,14.0
+0,High-crit (mostly daggers),Ornamental Straight Sword,StraightSwords,light,True,3.0,84.0,110,247,42.0,28.0,30.8,14.0
+0,High-crit (mostly daggers),Rapier,ThrustingSwords,light,False,2.5,60.0,130,235,45.0,30.0,24.0,10.0
+0,High-crit (mostly daggers),Rogier's Rapier,ThrustingSwords,light,False,3.5,62.0,110,227,49.0,33.0,26.4,11.0
+2,Medium weapons,Battle Axe,Axes,light,False,4.5,112.0,100,313,47.0,31.0,37.2,15.0
+2,Medium weapons,Celebrant's Cleaver,Axes,light,False,4.5,112.0,100,306,47.0,31.0,39.6,15.0
+2,Medium weapons,Forked Hatchet,Axes,light,False,2.5,106.0,100,259,40.0,27.0,32.4,13.0
+2,Medium weapons,Hand Axe,Axes,light,False,3.5,106.0,100,286,42.0,28.0,33.6,14.0
+2,Medium weapons,Icerind Hatchet,Axes,light,True,3.0,94.0,100,281,40.0,27.0,29.7,13.0
+2,Medium weapons,Iron Cleaver,Axes,light,False,6.0,122.0,100,306,51.0,34.0,40.8,17.0
+2,Medium weapons,Jawbone Axe,Axes,light,False,5.5,122.0,100,318,49.0,33.0,43.2,16.0
+2,Medium weapons,Ripple Blade,Axes,light,True,4.5,112.0,100,183,47.0,31.0,37.2,15.0
+2,Medium weapons,Rosus' Axe,Axes,light,True,5.5,116.0,100,450,44.0,33.5,36.3,16.0
+2,Medium weapons,Sacrificial Axe,Axes,light,False,5.5,122.0,100,325,49.0,33.0,39.6,16.0
+2,Medium weapons,Stormhawk Axe,Axes,light,True,5.5,116.0,100,333,49.0,33.0,34.1,16.0
+2,Medium weapons,Venomous Fang,Claws,light,False,2.5,78.0,100,237,36.0,21.0,22.8,10.0
+2,Medium weapons,Bandit's Curved Sword,CurvedSwords,light,False,5.0,98.0,100,289,48.0,36.0,36.0,12.0
+2,Medium weapons,Beastman's Curved Sword,CurvedSwords,light,False,4.0,98.0,100,276,44.0,33.0,32.4,11.0
+2,Medium weapons,Eclipse Shotel,CurvedSwords,light,True,3.0,94.0,100,376,35.0,31.25,27.5,10.0
+2,Medium weapons,Falchion,CurvedSwords,light,False,3.5,94.0,100,267,42.0,31.0,31.2,10.0
+2,Medium weapons,Flowing Curved Sword,CurvedSwords,light,False,3.5,94.0,100,267,42.0,31.0,31.2,10.0
+2,Medium weapons,Grossmesser,CurvedSwords,light,False,4.5,98.0,100,281,46.0,34.0,33.6,11.0
+2,Medium weapons,Magma Blade,CurvedSwords,light,True,4.0,98.0,100,386,44.0,33.5,29.7,11.0
+2,Medium weapons,Mantis Blade,CurvedSwords,light,False,4.0,94.0,100,274,44.0,33.0,32.4,11.0
+2,Medium weapons,Scavenger's Curved Sword,CurvedSwords,light,False,3.5,84.0,100,257,40.0,30.0,30.0,10.0
+2,Medium weapons,Scimitar,CurvedSwords,light,False,3.0,90.0,100,259,40.0,30.0,30.0,10.0
+2,Medium weapons,Serpent-God's Curved Sword,CurvedSwords,light,False,4.0,98.0,100,276,44.0,33.0,32.4,11.0
+2,Medium weapons,Shamshir,CurvedSwords,light,False,3.5,90.0,100,264,42.0,31.0,31.2,10.0
+2,Medium weapons,Shotel,CurvedSwords,light,False,2.0,86.0,100,235,37.0,27.0,26.4,9.0
+2,Medium weapons,Wing of Astel,CurvedSwords,light,True,2.5,84.0,100,350,28.0,30.25,25.3,9.0
+2,Medium weapons,Celebrant's Sickle,Daggers,light,False,1.5,56.0,100,193,35.0,20.0,18.0,10.0
+2,Medium weapons,Cinquedea,Daggers,light,True,3.5,68.0,100,240,43.0,25.0,19.8,12.0
+2,Medium weapons,Crystal Knife,Daggers,light,True,2.0,62.0,100,329,32.0,21.25,18.0,10.0
+2,Medium weapons,Ivory Sickle,Daggers,light,True,2.0,56.0,100,294,26.0,21.75,18.0,10.0
+2,Medium weapons,Wakizashi,Daggers,light,False,3.0,66.0,100,230,42.0,24.0,21.6,12.0
+2,Medium weapons,Caestus,Fists,light,False,1.5,100.0,100,220,35.0,20.0,24.0,10.0
+2,Medium weapons,Cipher Pata,Fists,light,True,0.0,90.0,100,208,9.0,25.75,20.9,9.0
+2,Medium weapons,Clinging Bone,Fists,light,True,3.0,94.0,100,254,31.0,21.75,23.1,10.0
+2,Medium weapons,Grafted Dragon,Fists,light,True,2.5,104.0,100,357,27.0,24.5,24.2,11.0
+2,Medium weapons,Iron Ball,Fists,light,False,2.5,110.0,100,247,38.0,22.0,26.4,11.0
+2,Medium weapons,Spiked Caestus,Fists,light,False,2.0,100.0,100,222,35.0,20.0,24.0,10.0
+2,Medium weapons,Star Fist,Fists,light,False,3.0,112.0,100,257,41.0,23.0,27.6,11.0
+2,Medium weapons,Veteran's Prosthesis,Fists,light,True,4.0,110.0,100,332,30.0,27.0,26.4,12.0
+2,Medium weapons,Bastard's Stars,Flails,light,True,5.5,106.0,100,364,32.0,30.0,22.0,15.0
+2,Medium weapons,Chainlink Flail,Flails,light,False,8.0,122.0,100,274,43.0,28.0,28.8,18.0
+2,Medium weapons,Family Heads,Flails,light,True,5.5,106.0,100,362,37.0,28.5,22.0,15.0
+2,Medium weapons,Flail,Flails,light,False,5.0,112.0,100,274,36.0,24.0,24.0,15.0
+2,Medium weapons,Nightrider Flail,Flails,light,False,6.0,116.0,100,281,37.0,25.0,25.2,15.0
+2,Medium weapons,Lucerne,Halberds,polearm,False,7.0,122.0,100,296,52.0,33.0,46.8,14.0
+2,Medium weapons,Pest's Glaive,Halberds,polearm,False,7.0,114.0,100,294,52.0,33.0,46.8,14.0
+2,Medium weapons,Club,Hammers,light,False,3.5,102.0,100,252,41.0,27.0,32.4,13.0
+2,Medium weapons,Curved Club,Hammers,light,False,5.0,106.0,100,279,45.0,30.0,36.0,15.0
+2,Medium weapons,Envoy's Horn,Hammers,light,True,4.0,106.0,100,386,38.0,29.0,30.8,14.0
+2,Medium weapons,Hammer,Hammers,light,False,6.5,116.0,100,303,51.0,34.0,43.2,17.0
+2,Medium weapons,Mace,Hammers,light,False,4.5,112.0,100,281,45.0,30.0,36.0,15.0
+2,Medium weapons,Marika's Hammer,Hammers,light,True,6.0,116.0,100,406,44.0,33.5,36.3,16.0
+2,Medium weapons,Monk's Flamemace,Hammers,light,False,6.0,112.0,100,308,49.0,33.0,39.6,16.0
+2,Medium weapons,Morning Star,Hammers,light,False,5.0,116.0,100,289,47.0,31.0,37.2,15.0
+2,Medium weapons,Nox Flowing Hammer,Hammers,light,True,6.5,116.0,100,298,51.0,34.0,37.4,17.0
+2,Medium weapons,Ringed Finger,Hammers,light,True,4.5,94.0,100,296,38.0,29.0,30.8,14.0
+2,Medium weapons,Scepter of the All-Knowing,Hammers,light,True,4.5,84.0,100,398,36.0,27.75,29.7,13.0
+2,Medium weapons,Spiked Club,Hammers,light,False,5.0,106.0,100,279,45.0,30.0,36.0,15.0
+2,Medium weapons,Varre's Bouquet,Hammers,light,True,2.0,100.0,100,112,38.0,25.0,27.5,12.0
+2,Medium weapons,Warpick,Hammers,light,False,2.5,106.0,100,264,40.0,27.0,32.4,13.0
+2,Medium weapons,Bloody Helice,HeavyThrustingSwords,large,True,8.0,94.0,100,296,57.0,40.0,37.4,17.0
+2,Medium weapons,Dragon King's Cragblade,HeavyThrustingSwords,large,True,8.0,98.0,100,369,46.0,35.5,37.4,17.0
+2,Medium weapons,Godskin Stitcher,HeavyThrustingSwords,large,False,7.0,94.0,100,311,55.0,38.0,39.6,16.0
+2,Medium weapons,Dragonscale Blade,Katanas,light,True,5.5,90.0,100,269,35.0,31.25,33.0,15.0
+2,Medium weapons,Hand of Malenia,Katanas,light,True,7.0,90.0,100,286,49.0,33.0,36.3,16.0
+2,Medium weapons,Meteoric Ore Blade,Katanas,light,True,7.5,104.0,100,450,50.0,34.5,36.3,16.0
+2,Medium weapons,Moonveil,Katanas,light,True,6.5,90.0,100,391,31.0,33.75,34.1,15.0
+2,Medium weapons,Nagakiba,Katanas,light,False,7.0,90.0,100,281,49.0,33.0,39.6,16.0
+2,Medium weapons,Rivers of Blood,Katanas,light,True,6.5,90.0,100,372,36.0,32.5,34.1,15.0
+2,Medium weapons,Serpentbone Blade,Katanas,light,True,6.0,84.0,100,294,45.0,30.0,36.0,15.0
+2,Medium weapons,Uchigatana,Katanas,light,False,5.5,90.0,100,281,45.0,30.0,36.0,15.0
+2,Medium weapons,Halo Scythe,Reapers,polearm,True,8.5,114.0,100,475,42.0,32.25,34.1,15.0
+2,Medium weapons,Scythe,Reapers,polearm,False,7.5,110.0,100,306,45.0,30.0,36.0,15.0
+2,Medium weapons,Winged Scythe,Reapers,polearm,True,7.5,110.0,100,467,30.0,32.5,33.0,15.0
+2,Medium weapons,Celebrant's Rib-Rake,Spears,polearm,False,5.0,68.0,100,267,40.0,25.0,39.6,15.0
+2,Medium weapons,Clayman's Harpoon,Spears,polearm,False,5.5,80.0,100,398,49.0,28.25,39.6,16.0
+2,Medium weapons,Cleanrot Spear,Spears,polearm,True,5.5,80.0,100,410,49.0,28.25,36.3,16.0
+2,Medium weapons,Cross-Naginata,Spears,polearm,False,8.0,88.0,100,298,52.0,32.0,46.8,19.0
+2,Medium weapons,Crystal Spear,Spears,polearm,True,5.5,80.0,100,349,48.0,27.75,36.3,16.0
+2,Medium weapons,Death Ritual Spear,Spears,polearm,True,6.5,84.0,110,398,54.0,30.75,39.6,18.0
+2,Medium weapons,Inquisitor's Girandole,Spears,polearm,True,7.5,88.0,100,410,56.0,31.75,40.7,18.0
+2,Medium weapons,Iron Spear,Spears,polearm,False,4.5,80.0,100,279,42.0,26.0,37.2,15.0
+2,Medium weapons,Partisan,Spears,polearm,False,6.5,84.0,100,301,48.0,30.0,43.2,18.0
+2,Medium weapons,Pike,Spears,polearm,False,7.5,82.0,100,281,53.0,33.0,46.8,19.0
+2,Medium weapons,Rotten Crystal Spear,Spears,polearm,True,5.5,80.0,100,329,48.0,27.75,36.3,16.0
+2,Medium weapons,Short Spear,Spears,polearm,False,4.0,80.0,100,274,40.0,25.0,36.0,15.0
+2,Medium weapons,Spear,Spears,polearm,False,4.5,80.0,100,279,42.0,26.0,37.2,15.0
+2,Medium weapons,Spiked Spear,Spears,polearm,False,6.0,80.0,100,294,46.0,28.0,40.8,17.0
+2,Medium weapons,Torchpole,Spears,polearm,True,6.0,72.0,100,329,48.0,27.75,40.8,16.0
+2,Medium weapons,Broadsword,StraightSwords,light,False,4.0,94.0,100,286,47.0,31.0,37.2,15.0
+2,Medium weapons,Cane Sword,StraightSwords,light,False,2.5,86.0,100,235,41.0,27.0,32.4,13.0
+2,Medium weapons,Carian Knight's Sword,StraightSwords,light,True,4.0,90.0,100,430,36.0,32.5,34.1,15.0
+2,Medium weapons,Coded Sword,StraightSwords,light,True,2.5,76.0,100,208,13.0,31.0,29.7,13.0
+2,Medium weapons,Crystal Sword,StraightSwords,light,True,4.5,98.0,100,425,44.0,33.5,36.3,16.0
+2,Medium weapons,Golden Epitaph,StraightSwords,light,True,3.5,90.0,100,416,25.0,21.25,33.0,15.0
+2,Medium weapons,Lazuli Glintstone Sword,StraightSwords,light,True,3.5,94.0,100,423,30.0,32.5,33.0,15.0
+2,Medium weapons,Longsword,StraightSwords,light,False,3.5,90.0,100,269,45.0,30.0,36.0,15.0
+2,Medium weapons,Miquellan Knight's Sword,StraightSwords,light,True,3.5,90.0,100,423,40.0,31.0,33.0,15.0
+2,Medium weapons,Regalia of Eochaid,StraightSwords,light,True,5.5,108.0,100,357,48.0,33.25,36.3,17.0
+2,Medium weapons,Rotten Crystal Sword,StraightSwords,light,True,4.5,98.0,100,410,48.0,32.75,36.3,16.0
+2,Medium weapons,Short Sword,StraightSwords,light,False,3.0,90.0,100,249,42.0,28.0,33.6,14.0
+2,Medium weapons,Sword of Night and Flame,StraightSwords,light,True,4.0,94.0,100,487,36.0,34.0,34.1,15.0
+2,Medium weapons,Sword of St. Trina,StraightSwords,light,True,3.0,90.0,100,340,39.0,28.5,30.8,14.0
+2,Medium weapons,Warhawk's Talon,StraightSwords,light,False,3.0,84.0,100,247,42.0,28.0,36.0,14.0
+2,Medium weapons,Weathered Straight Sword,StraightSwords,light,False,3.0,90.0,100,252,43.0,29.0,32.4,14.0
+2,Medium weapons,Antspur Rapier,ThrustingSwords,light,False,3.0,62.0,100,240,47.0,31.0,25.2,10.0
+2,Medium weapons,Cleanrot Knight's Sword,ThrustingSwords,light,False,4.0,66.0,100,267,51.0,34.0,27.6,11.0
+2,Medium weapons,Estoc,ThrustingSwords,light,False,4.5,66.0,100,262,54.0,36.0,28.8,12.0
+2,Medium weapons,Frozen Needle,ThrustingSwords,light,True,2.5,60.0,100,242,40.0,31.0,22.0,10.0
+2,Medium weapons,Noble's Estoc,ThrustingSwords,light,False,3.5,60.0,100,254,49.0,33.0,26.4,11.0
+2,Medium weapons,Beast-Repellent Torch,Torches,light,True,2.5,94.0,100,396,23.0,19.75,22.8,14.0
+2,Medium weapons,Ghostflame Torch,Torches,light,True,2.5,104.0,100,342,21.0,20.25,22.8,14.0
+2,Medium weapons,Sentry's Torch,Torches,light,True,5.0,120.0,100,382,30.0,24.75,24.2,18.0
+2,Medium weapons,St. Trina's Torch,Torches,light,True,3.0,104.0,100,346,25.0,21.25,22.0,15.0
+2,Medium weapons,Steel-Wire Torch,Torches,light,True,3.0,104.0,100,416,25.0,21.0,22.8,15.0
+2,Medium weapons,Torch,Torches,light,True,1.5,84.0,100,369,21.0,17.5,22.8,12.0
+2,Medium weapons,Eleonora's Poleblade,Twinblades,light,True,6.0,84.0,100,352,33.0,29.0,30.8,14.0
+2,Medium weapons,Gargoyle's Black Blades,Twinblades,light,True,8.5,100.0,100,435,32.0,34.25,35.2,16.0
+2,Medium weapons,Gargoyle's Twinblade,Twinblades,light,False,8.5,100.0,100,301,48.0,32.0,38.4,16.0
+2,Medium weapons,Godskin Peeler,Twinblades,light,False,8.0,90.0,100,296,47.0,31.0,37.2,15.0
+2,Medium weapons,Twinblade,Twinblades,light,False,7.0,90.0,100,291,45.0,30.0,36.0,15.0
+2,Medium weapons,Twinned Knight Swords,Twinblades,light,False,8.0,94.0,100,298,47.0,31.0,37.2,15.0
+2,Medium weapons,Giant's Red Braid,Whips,light,True,2.5,88.0,100,329,24.0,15.5,16.5,10.0
+2,Medium weapons,Hoslow's Petal Whip,Whips,light,False,3.5,92.0,100,269,28.0,17.0,20.4,11.0
+2,Medium weapons,Magma Whip Candlestick,Whips,light,True,2.5,88.0,100,352,21.0,16.5,16.5,10.0
+2,Medium weapons,Thorned Whip,Whips,light,False,2.5,84.0,100,249,26.0,15.0,18.0,10.0
+2,Medium weapons,Urumi,Whips,light,False,3.0,92.0,100,247,27.0,16.0,18.0,11.0
+2,Medium weapons,Whip,Whips,light,False,2.0,84.0,100,245,25.0,15.0,18.0,10.0
+3,Large weapons,Warped Axe,Axes,light,False,7.5,128.0,100,303,56.0,37.0,51.6,18.0
+3,Large weapons,Zweihander,ColossalSwords,colossal,False,15.5,126.0,100,345,67.0,40.0,54.0,22.0
+3,Large weapons,Bloodhound's Fang,CurvedGreatswords,large,True,11.5,122.0,100,345,68.0,36.0,48.4,21.0
+3,Large weapons,Dismounter,CurvedGreatswords,large,False,10.0,122.0,100,338,65.0,35.0,50.4,20.0
+3,Large weapons,Monk's Flameblade,CurvedGreatswords,large,False,9.0,122.0,100,328,61.0,33.0,46.8,19.0
+3,Large weapons,Omen Cleaver,CurvedGreatswords,large,False,11.5,128.0,100,347,68.0,36.0,52.8,21.0
+3,Large weapons,Onyx Lord's Greatsword,CurvedGreatswords,large,True,11.5,128.0,100,475,57.0,32.25,48.4,21.0
+3,Large weapons,Zamor Curved Sword,CurvedGreatswords,large,True,9.0,128.0,100,306,61.0,33.0,42.9,19.0
+3,Large weapons,Battle Hammer,GreatHammers,large,False,10.0,194.0,100,320,68.0,36.0,52.8,21.0
+3,Large weapons,Beastclaw Greathammer,GreatHammers,large,True,9.0,182.0,100,467,62.0,36.0,46.2,20.0
+3,Large weapons,Brick Hammer,GreatHammers,large,False,12.5,218.0,100,298,74.0,40.0,57.6,23.0
+3,Large weapons,Celebrant's Skull,GreatHammers,large,False,8.5,182.0,100,338,63.0,34.0,48.0,19.0
+3,Large weapons,Curved Great Club,GreatHammers,large,False,10.0,194.0,100,355,68.0,36.0,52.8,21.0
+3,Large weapons,Devourer's Scepter,GreatHammers,large,True,11.5,154.0,100,443,62.0,36.0,46.2,20.0
+3,Large weapons,Envoy's Long Horn,GreatHammers,large,True,9.5,154.0,100,485,58.0,33.75,42.9,19.0
+3,Large weapons,Great Mace,GreatHammers,large,False,11.5,200.0,100,328,71.0,38.0,55.2,22.0
+3,Large weapons,Great Stars,GreatHammers,large,False,10.0,182.0,100,330,68.0,36.0,52.8,21.0
+3,Large weapons,Greathorn Hammer,GreatHammers,large,False,10.0,172.0,100,328,65.0,35.0,50.4,20.0
+3,Large weapons,Large Club,GreatHammers,large,False,8.5,154.0,100,320,60.0,32.0,45.6,18.0
+3,Large weapons,Pickaxe,GreatHammers,large,False,10.0,190.0,100,352,68.0,36.0,52.8,21.0
+3,Large weapons,Rotten Battle Hammer,GreatHammers,large,False,10.0,194.0,100,308,68.0,36.0,52.8,21.0
+3,Large weapons,Lance,GreatSpears,polearm,False,9.0,122.0,100,301,57.0,36.0,52.8,21.0
+3,Large weapons,Mohgwyn's Sacred Spear,GreatSpears,polearm,True,10.0,128.0,100,386,57.0,39.25,50.6,22.0
+3,Large weapons,Serpent-Hunter,GreatSpears,polearm,True,12.0,146.0,100,271,72.0,42.0,55.0,24.0
+3,Large weapons,Siluria's Tree,GreatSpears,polearm,True,10.0,128.0,100,440,51.0,40.75,50.6,22.0
+3,Large weapons,Treespear,GreatSpears,polearm,True,9.5,122.0,100,491,55.0,38.25,54.0,21.0
+3,Large weapons,Vyke's War Spear,GreatSpears,polearm,True,8.0,122.0,100,413,52.0,36.0,46.2,20.0
+3,Large weapons,Axe of Godrick,Greataxes,large,True,11.0,150.0,100,347,65.0,35.0,46.2,20.0
+3,Large weapons,Butchering Knife,Greataxes,large,False,8.5,150.0,100,328,58.0,31.0,44.4,18.0
+3,Large weapons,Crescent Moon Axe,Greataxes,large,False,12.5,156.0,100,357,68.0,36.0,52.8,21.0
+3,Large weapons,Gargoyle's Black Axe,Greataxes,large,True,8.5,150.0,100,539,49.0,33.75,40.7,18.0
+3,Large weapons,Gargoyle's Great Axe,Greataxes,large,False,8.5,150.0,100,301,58.0,31.0,44.4,18.0
+3,Large weapons,Great Omenkiller Cleaver,Greataxes,large,False,11.0,150.0,100,347,63.0,36.0,50.4,20.0
+3,Large weapons,Greataxe,Greataxes,large,False,13.0,168.0,100,369,69.0,37.0,54.0,21.0
+3,Large weapons,Longhaft Axe,Greataxes,large,False,12.5,156.0,100,357,68.0,36.0,52.8,21.0
+3,Large weapons,Rusted Anchor,Greataxes,large,False,12.5,164.0,100,360,68.0,36.0,52.8,21.0
+3,Large weapons,Winged Greathorn,Greataxes,large,True,11.0,150.0,100,318,65.0,35.0,46.2,20.0
+3,Large weapons,Banished Knight's Greatsword,Greatswords,large,False,10.0,132.0,100,347,68.0,36.0,52.8,21.0
+3,Large weapons,Bastard Sword,Greatswords,large,False,9.0,126.0,100,338,65.0,35.0,50.4,20.0
+3,Large weapons,Claymore,Greatswords,large,False,9.0,126.0,100,338,65.0,35.0,50.4,20.0
+3,Large weapons,Dark Moon Greatsword,Greatswords,large,True,10.0,126.0,100,440,57.0,39.0,48.4,21.0
+3,Large weapons,Death's Poker,Greatswords,large,True,8.5,116.0,100,389,60.0,34.5,42.9,19.0
+3,Large weapons,Flamberge,Greatswords,large,False,10.0,118.0,100,316,65.0,35.0,50.4,20.0
+3,Large weapons,Forked Greatsword,Greatswords,large,False,9.0,112.0,100,303,61.0,33.0,46.8,19.0
+3,Large weapons,Gargoyle's Greatsword,Greatswords,large,False,11.5,138.0,100,325,71.0,38.0,55.2,22.0
+3,Large weapons,Golden Order Greatsword,Greatswords,large,True,10.0,118.0,100,462,55.0,37.5,46.2,20.0
+3,Large weapons,Helphen's Steeple,Greatswords,large,True,11.5,132.0,100,494,66.0,39.75,50.6,22.0
+3,Large weapons,Iron Greatsword,Greatswords,large,False,12.0,140.0,100,365,73.0,39.0,56.4,22.0
+3,Large weapons,Knight's Greatsword,Greatswords,large,False,10.0,126.0,100,345,68.0,36.0,52.8,21.0
+3,Large weapons,Lordsworn's Greatsword,Greatswords,large,False,9.0,126.0,110,333,65.0,35.0,50.4,20.0
+3,Large weapons,Marais Executioner's Sword,Greatswords,large,True,11.5,138.0,100,379,68.0,39.25,50.6,22.0
+3,Large weapons,Ordovis's Greatsword,Greatswords,large,True,12.0,134.0,100,431,69.0,40.25,51.7,22.0
+3,Large weapons,Sacred Relic Sword,Greatswords,large,True,11.0,112.0,110,475,62.0,36.0,46.2,20.0
+3,Large weapons,Sword of Milos,Greatswords,large,True,10.0,126.0,100,345,68.0,36.0,48.4,21.0
+3,Large weapons,Banished Knight's Halberd,Halberds,polearm,False,8.0,122.0,100,306,55.0,35.0,50.4,15.0
+3,Large weapons,Commander's Standard,Halberds,polearm,True,11.5,136.0,100,338,64.0,41.0,53.9,17.0
+3,Large weapons,Dragon Halberd,Halberds,polearm,True,10.5,136.0,100,330,58.0,40.25,51.7,16.0
+3,Large weapons,Gargoyle's Halberd,Halberds,polearm,False,12.0,152.0,100,320,66.0,42.0,60.0,18.0
+3,Large weapons,Glaive,Halberds,polearm,False,10.0,128.0,100,323,60.0,38.0,55.2,16.0
+3,Large weapons,Guardian's Swordspear,Halberds,polearm,False,9.0,128.0,100,340,57.0,36.0,52.8,15.0
+3,Large weapons,Halberd,Halberds,polearm,False,8.0,122.0,100,306,55.0,35.0,50.4,15.0
+3,Large weapons,Loretta's War Sickle,Halberds,polearm,True,10.0,128.0,100,442,57.0,39.25,50.6,16.0
+3,Large weapons,Nightrider Glaive,Halberds,polearm,False,12.0,140.0,100,316,66.0,42.0,60.0,18.0
+3,Large weapons,Ripple Crescent Halberd,Halberds,polearm,True,8.5,124.0,100,210,56.0,35.0,51.6,15.0
+3,Large weapons,Vulgar Militia Saw,Halberds,polearm,False,8.0,128.0,100,308,55.0,35.0,50.4,15.0
+3,Large weapons,Vulgar Militia Shotel,Halberds,polearm,False,8.0,128.0,100,296,55.0,35.0,50.4,15.0
+3,Large weapons,Stone Club,Hammers,light,False,7.0,130.0,100,298,52.0,35.0,43.2,17.0
+3,Large weapons,Grave Scythe,Reapers,polearm,False,9.5,120.0,100,352,49.0,33.0,39.6,16.0
+3,Large weapons,Bolt of Gransax,Spears,polearm,True,8.5,88.0,100,394,60.0,35.0,44.0,20.0
+4,Colossal weapons,Godslayer's Greatsword,ColossalSwords,colossal,True,17.5,120.0,100,479,63.0,40.75,49.5,22.0
+4,Colossal weapons,Grafted Blade Greatsword,ColossalSwords,colossal,True,21.0,160.0,100,396,80.0,48.0,58.3,26.0
+4,Colossal weapons,Greatsword,ColossalSwords,colossal,False,23.0,156.0,100,401,84.0,50.0,67.2,28.0
+4,Colossal weapons,Maliketh's Black Blade,ColossalSwords,colossal,True,22.0,156.0,100,511,68.0,39.25,60.5,27.0
+4,Colossal weapons,Royal Greatsword,ColossalSwords,colossal,True,20.0,150.0,100,602,71.0,48.75,57.2,26.0
+4,Colossal weapons,Ruins Greatsword,ColossalSwords,colossal,True,23.0,168.0,100,393,82.0,51.5,61.6,28.0
+4,Colossal weapons,Starscourge Greatsword,ColossalSwords,colossal,True,20.0,156.0,100,519,65.0,37.25,57.2,26.0
+4,Colossal weapons,Troll Knight's Sword,ColossalSwords,colossal,True,18.0,150.0,100,499,70.0,46.0,55.0,25.0
+4,Colossal weapons,Troll's Golden Sword,ColossalSwords,colossal,False,19.0,152.0,100,379,76.0,46.0,61.2,25.0
+4,Colossal weapons,Watchdog's Greatsword,ColossalSwords,colossal,False,22.0,164.0,100,347,82.0,49.0,66.0,27.0
+4,Colossal weapons,Axe of Godfrey,ColossalWeapons,colossal,True,18.0,150.0,100,404,75.0,45.0,55.0,25.0
+4,Colossal weapons,Dragon Greatclaw,ColossalWeapons,colossal,True,16.0,150.0,100,485,66.0,43.0,51.7,23.0
+4,Colossal weapons,Duelist Greataxe,ColossalWeapons,colossal,False,20.0,156.0,100,416,78.0,47.0,62.4,26.0
+4,Colossal weapons,Envoy's Greathorn,ColossalWeapons,colossal,True,19.5,202.0,100,487,70.0,46.0,55.0,25.0
+4,Colossal weapons,Fallingstar Beast Jaw,ColossalWeapons,colossal,True,21.5,180.0,100,528,70.0,46.0,55.0,25.0
+4,Colossal weapons,Ghiza's Wheel,ColossalWeapons,colossal,True,19.0,184.0,100,382,73.0,43.0,52.8,24.0
+4,Colossal weapons,Giant-Crusher,ColossalWeapons,colossal,False,26.5,224.0,100,379,88.0,52.0,69.6,29.0
+4,Colossal weapons,Golem's Halberd,ColossalWeapons,colossal,False,21.5,134.0,100,387,75.0,45.0,60.0,25.0
+4,Colossal weapons,Great Club,ColossalWeapons,colossal,True,17.0,190.0,100,489,70.0,42.5,56.4,23.0
+4,Colossal weapons,Prelate's Inferno Crozier,ColossalWeapons,colossal,False,23.5,210.0,100,382,82.0,49.0,66.0,27.0
+4,Colossal weapons,Rotten Greataxe,ColossalWeapons,colossal,False,20.0,156.0,100,396,78.0,47.0,62.4,26.0
+4,Colossal weapons,Rotten Staff,ColossalWeapons,colossal,True,18.0,200.0,100,404,75.0,45.0,55.0,25.0
+4,Colossal weapons,Staff of the Avatar,ColossalWeapons,colossal,True,20.0,210.0,100,454,73.0,48.0,57.2,26.0
+4,Colossal weapons,Troll's Hammer,ColossalWeapons,colossal,True,16.0,184.0,100,484,66.0,42.25,55.2,23.0
+4,Colossal weapons,Watchdog's Staff,ColossalWeapons,colossal,True,19.0,200.0,100,404,75.0,45.0,55.0,25.0
+4,Colossal weapons,Beastman's Cleaver,CurvedGreatswords,large,False,16.5,164.0,100,350,81.0,43.0,62.4,25.0
+4,Colossal weapons,Magma Wyrm's Scalesword,CurvedGreatswords,large,True,15.0,140.0,100,460,66.0,36.75,55.0,24.0
+4,Colossal weapons,Cranial Vessel Candlestand,GreatHammers,large,True,12.5,190.0,100,480,71.0,40.5,52.8,23.0
+4,Colossal weapons,Executioner's Greataxe,Greataxes,large,False,15.0,172.0,115,367,74.0,40.0,57.6,23.0
+4,Colossal weapons,Blasphemous Blade,Greatswords,large,True,13.5,138.0,100,487,72.0,42.75,55.0,24.0
+4,Colossal weapons,Gargoyle's Blackblade,Greatswords,large,True,11.5,138.0,100,547,60.0,41.25,50.6,22.0
+4,Colossal weapons,Gargoyle's Black Halberd,Halberds,polearm,True,12.0,152.0,100,553,54.0,45.0,55.0,18.0
+4,Colossal weapons,Golden Halberd,Halberds,polearm,True,13.5,152.0,100,541,65.0,44.75,57.2,18.0

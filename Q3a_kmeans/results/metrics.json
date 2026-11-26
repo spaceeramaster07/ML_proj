@@ -1,0 +1,21 @@
+{
+  "k": 5,
+  "k_gain_rule": 5,
+  "k_kneedle": 4,
+  "n_weapons": 269,
+  "wcss": 543.03,
+  "silhouette": 0.381,
+  "davies_bouldin": 0.92,
+  "stability": 0.89,
+  "ari_vs_weapon_type": 0.121,
+  "ari_vs_weapon_class": 0.524,
+  "types_with_>=80pct_in_one_cluster": 20,
+  "n_types": 27,
+  "cluster_sizes": {
+    "Ranged (bows)": 16,
+    "High-crit (mostly daggers)": 23,
+    "Medium weapons": 128,
+    "Large weapons": 69,
+    "Colossal weapons": 33
+  }
+}
